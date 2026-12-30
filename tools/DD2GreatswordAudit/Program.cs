@@ -19,7 +19,7 @@ static Track Fixture(MotVersion version) {
     t.Read(h);t.ReadFrameDataTranslation(h);return t;
 }
 foreach(var version in new[]{MotVersion.DD2,MotVersion.MHWILDS,MotVersion.MHWILDS_Updated,MotVersion.OniWS,MotVersion.RE9,MotVersion.Pragmata}) {
-    var t=Fixture(version);var zx=version==MotVersion.Pragmata;
+    var t=Fixture(version);var zx=version is MotVersion.MHWILDS_Updated or MotVersion.Pragmata;
     Near(t.translations![0],new(10,20,30),"First key");
     Near(t.translations[1],zx?new(10+3*0xABCD/65535f,20,30+2*0x1234/65535f):new(10,20+2*0x1234/65535f,30+3*0xABCD/65535f),"Middle key / byte order");
     Near(t.translations[2],zx?new(13,20,32):new(10,22,33),"Last key");
