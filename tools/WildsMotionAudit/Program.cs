@@ -4,6 +4,8 @@ using ReeLib.Mot;
 using ReExtractor.Core;
 using SharpGLTF.Schema2;
 
+PackedTranslationChecks.Run();
+if (args.Length == 0) return;
 if (args.Length != 2)
     throw new ArgumentException("Expected extracted game root and GLB output directory");
 
