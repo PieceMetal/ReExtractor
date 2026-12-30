@@ -10,7 +10,15 @@ ReExtractor 是一个面向 Windows 的 RE Engine 资源工作台，用于加载
 
 > 请在 Releases 页面选择所需版本的 Windows x64 构建包，解压后运行唯一的 `ReExtractor-vX.Y.Z.exe`。首次启动会自动释放必要的贴图解码库，并在程序旁生成设置、日志、路径 list 和导出目录。
 
-当前版本：`v1.4.21`
+当前版本 [v1.4.23（Windows x64 下载）](https://github.com/PieceMetal/ReExtractor/releases/download/v1.4.23/ReExtractor-v1.4.23-win-x64.zip)
+
+## v1.4.23 更新
+
+- 修复《怪物猎人：荒野》部分武器动作在预览和导出时出现的滑步、异常横移和上下漂移，保留原动作的正常位移。已导出的受影响动画需要重新导出。详见 [版本说明](docs/RELEASE_NOTES_v1.4.23.md)。
+
+## v1.4.22 更新
+
+- 修复《龙之信条 2》部分大剑动作在预览和导出时异常上下漂移的问题。详见 [版本说明](docs/RELEASE_NOTES_v1.4.22.md)。
 
 ## v1.4.21 更新
 
